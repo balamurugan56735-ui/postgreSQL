@@ -45,3 +45,15 @@ VALUES
 (10, 'Deepa', 18000);
 SELECT * FROM bank_accounts
 ORDER BY account_id;
+BEGIN;
+
+UPDATE bank_accounts
+SET balance = balance - 2000
+WHERE account_id = 5;
+
+UPDATE bank_accounts
+SET balance = balance + 2000
+WHERE account_id = 7;
+
+COMMIT;
+
